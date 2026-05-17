@@ -20,8 +20,9 @@ DEBUG = os.environ.get('DEBUG', 'False') == 'True'
 ALLOWED_HOSTS = [
     'localhost',
     '127.0.0.1',
-    '.onrender.com',   # для всех сервисов на Render
-    'offcon-backend.onrender.com',  # конкретный адрес
+    '.onrender.com',
+    'offcon-backend.onrender.com',
+    '*.up.railway.app',  # Add this line
 ]
 
 # Application definition
@@ -123,5 +124,6 @@ SIMPLE_JWT = {
 CSRF_TRUSTED_ORIGINS = [
     'https://*.onrender.com',
     'https://offcon-backend.onrender.com',
-    'https://offcon.vercel.app', 
+    'https://offcon.vercel.app',
+    'https://*.up.railway.app',  # Add this line
 ]
